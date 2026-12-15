@@ -75,3 +75,4 @@ User settings live under %APPDATA%\Steinberg\Cubase 14_64. The Preferences Impor
 Cubase, Steinberg, VST, and HALion are trademarks of Steinberg Media Technologies GmbH. Cubase 14 Pro is a commercial product licensed through Steinberg, and this page documents release history only. Windows is a trademark of Microsoft Corporation. Feature availability depends on the installed version and licensed modules.
 
 <!-- m:f1aa08bcb9 -->
+
